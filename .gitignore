@@ -3,4 +3,4 @@ __pycache__/
 .idea/
 .vs
 .vscode/
-
+config.py

@@ -1,0 +1,6 @@
+config.py
+.git
+.github
+__pycache__
+*.pyc
+.venv*
